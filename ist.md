@@ -15,7 +15,7 @@ Throughout my ongoing studies at IST, I've been working on various course projec
 * **LP** — Lógica para Programação
   * Project: [`a-sopa/LP-Project`](https://github.com/a-sopa/LP-Project)
 * **IAED** — Introdução aos Algoritmos e Estruturas de Dados
-  * Projects: [`a-sopa/invoicing-software`](https://github.com/a-sopa/invoicing-software)
+  * Project: [`a-sopa/invoicing-software`](https://github.com/a-sopa/invoicing-software)
 
 ### 2nd Year
 
