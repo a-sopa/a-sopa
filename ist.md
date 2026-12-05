@@ -24,4 +24,4 @@ Throughout my ongoing studies at IST, I've been working on various course projec
 * **SO** — Sistemas Operativos
   * Projects 1 & 2 (CloudIST): 🏗️ *(In Progress)*
 * **ASA** — Análise e Síntese de Algoritmos
-  * Project 1: 🏗️ *(In Progress)*
+  * Project: [`a-sopa/box-stacking-solver`](https://github.com/a-sopa/box-stacking-solver)
