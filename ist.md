@@ -22,6 +22,6 @@ Throughout my ongoing studies at IST, I've been working on various course projec
 * **PO** — Object Oriented Programming
   * Project: 🏗️ *(In Progress)*
 * **SO** — Operating Systems
-  * Projects 1 & 2 (CloudIST): 🏗️ *(In Progress)*
+  * Projects 1 & 2 (CloudIST): [`a-sopa/cloudIST`](https://github.com/a-sopa/cloudIST)
 * **ASA** — Analysis and Synthesis of Algorithms
   * Project: [`a-sopa/box-stacking-solver`](https://github.com/a-sopa/box-stacking-solver)
