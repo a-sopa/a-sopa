@@ -19,11 +19,11 @@
 ![](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 ![](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![](https://img.shields.io/badge/RISC--V-D01012?style=flat&logo=riscv&logoColor=white)
 <!-- ![](https://img.shields.io/badge/Prolog-74283C?style=flat&logo=duolingo&logoColor=white) !-->
 
 **Currently learning**  
-![](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![](https://img.shields.io/badge/Julia-9558B2?style=flat&logo=julia&logoColor=white)
 
 **Tools**  
