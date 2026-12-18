@@ -20,7 +20,7 @@ Throughout my ongoing studies at IST, I've been working on various course projec
 ### 2nd Year
 
 * **PO** — Object Oriented Programming
-  * Project: 🏗️ *(In Progress)*
+  * Project: [`a-sopa/express-retail-platform`](https://github.com/a-sopa/express-retail-platform)
 * **SO** — Operating Systems
   * Projects 1 & 2 (CloudIST): [`a-sopa/cloudIST`](https://github.com/a-sopa/cloudIST)
 * **ASA** — Analysis and Synthesis of Algorithms
