@@ -38,11 +38,11 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=a-sopa&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=a-sopa&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true" height="160" alt="GitHub Stats" />
   &nbsp;
   <img src="https://streak-stats.demolab.com/?user=a-sopa&theme=tokyonight" height="160" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=a-sopa&layout=compact&theme=tokyonight&forks=true&hide=prolog" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-sopa&layout=compact&theme=tokyonight&forks=true&hide=prolog" height="150" alt="Top Languages" />
 </p>
